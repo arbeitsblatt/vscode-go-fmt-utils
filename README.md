@@ -1,6 +1,6 @@
 # Go fmt utils
 
-Easy to use go-fmt-utils insert `fmt.Println` statement, by [@seekxz](https://github.com/seekxz)
+Easy to use go-fmt-utils insert `fmt.Println` statement, by [@stumpfgans](https://github.com/stumpfgans)
 
 # Installing
 
@@ -23,4 +23,4 @@ This plugin has been published to the vscode extension market, you can search an
 
 # License
 
-MIT © 2023 [seekxz](https://github.com/seekxz)
+MIT © 2023 [stumpfgans](https://github.com/stumpfgans)
